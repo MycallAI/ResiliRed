@@ -1,62 +1,77 @@
-# Nuxt SaaS Template
+# Awesome ResiliRed
 
-[![Nuxt UI](https://img.shields.io/badge/Made%20with-Nuxt%20UI-00DC82?logo=nuxt&labelColor=020420)](https://ui.nuxt.com)
+[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
+[![Resilience](https://img.shields.io/badge/Resilience-High-green)](https://resilired.org)
 
-Fully built SaaS application to launch your next project with a landing page, a pricing page, a documentation and a blog powered by [Nuxt UI](https://ui.nuxt.com) components.
-
-- [Live demo](https://saas-template.nuxt.dev/)
-- [Documentation](https://ui.nuxt.com/docs/getting-started/installation/nuxt)
-
-<a href="https://saas-template.nuxt.dev/" target="_blank">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://ui.nuxt.com/assets/templates/nuxt/saas-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://ui.nuxt.com/assets/templates/nuxt/saas-light.png">
-    <img alt="Nuxt SaaS Template" src="https://ui.nuxt.com/assets/templates/nuxt/saas-light.png">
-  </picture>
+<a href="#">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Synthesized_network.svg/1200px-Synthesized_network.svg.png" alt="ResiliRed Logo" align="left" style="margin-right: 25px" height=150>
 </a>
 
-## Quick Start
+> **ResiliRed** is a forward-thinking infrastructure initiative designed to harden communication networks against natural disasters. By learning from historical data and deploying advanced technology, ResiliRed ensures that connectivity remains a lifeline when it is needed most.
 
-```bash [Terminal]
-npm create nuxt@latest -- -t github:nuxt-ui-templates/saas
-```
+This list is a collection of the technologies, strategic pillars, impact metrics, and partners powering the ResiliRed ecosystem.
 
-## Deploy your own
+Contributions *very welcome* but first see [Contributing](#contributing).
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-name=saas&repository-url=https%3A%2F%2Fgithub.com%2Fnuxt-ui-templates%2Fsaas&demo-image=https%3A%2F%2Fui.nuxt.com%2Fassets%2Ftemplates%2Fnuxt%2Fsaas-dark.png&demo-url=https%3A%2F%2Fsaas-template.nuxt.dev%2F&demo-title=Nuxt%20SaaS%20Template&demo-description=A%20SaaS%20template%20with%20landing%2C%20pricing%2C%20docs%20and%20blog%20powered%20by%20Nuxt%20Content.)
+## Contents
 
-## Setup
+- [Strategic Pillars](#strategic-pillars)
+- [Technologies](#technologies)
+- [Impact Metrics](#impact-metrics)
+- [Partners](#partners)
+    - [Non-Profit & NGO](#non-profit--ngo)
+    - [For-Profit & Industry](#for-profit--industry)
+- [Contributing](#contributing)
 
-Make sure to install the dependencies:
+---
 
-```bash
-pnpm install
-```
+## Strategic Pillars
 
-## Development Server
+The core philosophy of ResiliRed rests on three defensive strategies designed to mitigate single points of failure:
 
-Start the development server on `http://localhost:3000`:
+- **Energy Independence** - Decoupling communication hubs from the main grid using renewable energy sources.
+- **Network Diversity** - Establishing diverse routing protocols to ensure data can always find a path.
+- **Underground Cabling** - Mitigating wind and debris damage by burying critical fiber optic infrastructure.
 
-```bash
-pnpm dev
-```
+## Technologies
 
-## Production
+- **Disaster Recovery Protocols** - Automated failover systems that prioritize emergency service traffic during crisis events.
+- **Network Fortification** - Physical hardening of data centers and exchange points to withstand Category 5 wind speeds and flooding.
+- **Redundant Fiber Paths** - Multiple physical routes for data transmission. If Route A is severed, traffic instantly reroutes to Route B.
+- **Solar Backup Systems** - High-capacity battery storage and solar arrays deployed at critical cell sites to bridge power outages.
 
-Build the application for production:
+## Impact Metrics
 
-```bash
-pnpm build
-```
+Data collected from recent minor weather events in upgraded zones:
 
-Locally preview production build:
+- **Emergency Uptime:** Maintained **99.9% uptime** for critical emergency service communications.
+- **Restoration Speed:** Network recovery time improved by **4x** compared to legacy infrastructure.
+- **Service Downtime:** Reduced by an average of **70%**.
 
-```bash
-pnpm preview
-```
+## Partners
 
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+ResiliRed relies on a robust ecosystem of organizations driving innovation, funding, and on-the-ground support.
 
-## Renovate integration
+### Non-Profit & NGO
 
-Install [Renovate GitHub app](https://github.com/apps/renovate/installations/select_target) on your repository and you are good to go.
+- [American Red Cross](https://www.redcross.org/) - Provides critical disaster relief and relies on resilient networks to coordinate volunteers and supply chains.
+- [FEMA](https://www.fema.gov/) - The Federal Emergency Management Agency provides cornerstone funding and coordinates federal disaster response mitigation.
+- [ITDRC](https://www.itdrc.org/) - The Information Technology Disaster Resource Center provides volunteer technical solutions to communities in crisis.
+- [NetHope](https://nethope.org/) - A consortium of global NGOs specializing in improving IT connectivity in disaster areas and developing regions.
+- [The Rockefeller Foundation](https://www.rockefellerfoundation.org/) - Champions urban resilience strategies and funds initiatives to build climate-ready infrastructure.
+
+### For-Profit & Industry
+
+- [AECOM](https://aecom.com/) - Premier infrastructure consulting firm designing complex underground utility projects and hardened facilities.
+- [Cisco](https://www.cisco.com/) - Global networking leader providing robust hardware and security frameworks for disaster-response networks.
+- [Corning](https://www.corning.com/) - Developer of advanced, durable fiber optic technology essential for deep underground data paths.
+- [Tesla Energy](https://www.tesla.com/energy) - Revolutionizing backup power with Powerwalls and Megapacks to store solar energy for critical infrastructure.
+- [Verizon](https://www.verizon.com/) - Major carrier partner investing capital into hardening cellular infrastructure and deploying mobile assets.
+
+## Contributing
+
+We welcome contributions from engineers, disaster relief specialists, and network architects. Please see `CONTRIBUTING.md` for details on how to propose new technologies or partners for the list.
+
+### License
+
+[![CC0](http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
